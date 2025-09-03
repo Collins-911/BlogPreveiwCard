@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Figtree", sans-serif;
+}
+
+body{
+    background-color:  hsl(47, 88%, 63%);
+}
+
+.container{
+    background-color: hsl(0, 0%, 100%);
+    width: 350px;
+    margin: auto;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    position: absolute;
+    height: 450px;
+    border-radius: 10px;
+    box-shadow: 7px 7px 1px hsl(0, 0%, 7%);
+    border: 1px solid hsl(0, 0%, 7%);
+}
+
+.innerContainer img{
+    width: 320px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.tag{
+    background-color: hsl(47, 88%, 63%);
+    width: 80px;
+    height: 30px;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 15px;
+}
+
+.tag p{
+  font-weight: bold;
+  line-height: 30px;
+}
+
+.publish{
+    font-size: 14px;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+
+h3{
+    margin-left: 15px;
+    margin-top: 10px;
+    font-weight: 800;
+}
+
+h3:active{
+    color: hsl(47, 88%, 63%);
+}
+.info{
+     margin-left: 15px;
+    margin-top: 10px;
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+
+}
+.profileSection{
+    margin-top: 20px;
+    margin-left: 15px;
+}
+.pfp {
+  display: flex;
+  align-items: center;
+  gap: 10px;        
+  font-weight: bold;
+}
+
+.pfp img {
+  width: 40px;
+
+}
